@@ -1,0 +1,1 @@
+# CleanRec ProGuard Rules
